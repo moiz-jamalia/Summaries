@@ -1,6 +1,5 @@
 #import "/template/cheatsheet.typ": *
 #show: cheatsheet.with(cols: 4)
-// Code und Tabellen nicht auf zwei Spalten verteilen
 #show raw.where(block: true): set block(breakable: false)
 #show table: set block(breakable: false)
 
