@@ -116,7 +116,6 @@ for (Animal x : animals) {
   }
 }
 ```
-
 = Overriding vs. Overloading
 #table(
   columns: (auto, 1fr, 1fr),
@@ -143,6 +142,8 @@ f(Integer.valueOf(5));  // B
 f(2.5);    // C, kein f(double) da
 f(2.5f);   // Compiler-Fehler
 ```
+
+#line(length: 100%, stroke: (paint: blue, thickness: 1pt, dash: "dashed"))
 
 == Overriding und Overloading kombiniert
 ```java
@@ -223,7 +224,7 @@ Parameter ist `Object`, nicht `Car`! Strings darin mit `equals` vergleichen.
 _Checked_ (`IOException`): `catch` oder `throws` nötig. \
 _Unchecked_ (`RuntimeException`): freiwillig, z.B. `IllegalArgumentException`, `IllegalStateException`, `NullPointerException`.
 
-== Eingaben prüfen
+== Input validation
 ```java
 Person(String name, int age) {
   if (name == null || name.isEmpty()) {
@@ -240,7 +241,10 @@ Person(String name, int age) {
 ```
 Zuerst auf `null` prüfen, dann erst Methoden aufrufen. Falscher Zeitpunkt statt falscher Wert: `IllegalStateException`.
 
-== Fangen
+#line(length: 100%, stroke: (paint: blue, thickness: 1pt, dash: "dashed"))
+
+
+== Throwing
 ```java
 try {
   load("a.txt");
@@ -263,6 +267,8 @@ Set<String> set = new HashSet<>();
 Map<String, Integer> map = new HashMap<>();
 ```
 
+#line(length: 100%, stroke: (paint: blue, thickness: 1pt, dash: "dashed"))
+
 == Zählen mit Map
 ```java
 for (String w : words) {
@@ -273,6 +279,8 @@ for (String w : words) {
   }
 }
 ```
+
+#line(length: 100%, stroke: (paint: blue, thickness: 1pt, dash: "dashed"))
 
 == Grössten Eintrag suchen
 ```java
@@ -286,6 +294,8 @@ for (var e : map.entrySet()) {
 }
 ```
 
+#line(length: 100%, stroke: (paint: blue, thickness: 1pt, dash: "dashed"))
+
 == Duplikate finden mit Set
 `add` gibt `false` zurück, wenn es schon drin ist.
 ```java
@@ -296,6 +306,8 @@ for (String w : words) {
 return true;   // alle verschieden
 ```
 
+#line(length: 100%, stroke: (paint: blue, thickness: 1pt, dash: "dashed"))
+
 == Alle Paare vergleichen
 ```java
 for (int i = 0; i < a.length; i++) {
@@ -305,12 +317,16 @@ for (int i = 0; i < a.length; i++) {
 }
 ```
 
+#line(length: 100%, stroke: (paint: blue, thickness: 1pt, dash: "dashed"))
+
 == Immer zwei nebeneinander
 ```java
 for (int i = 0; i + 1 < n; i += 2) {
   // list.get(i) und list.get(i + 1)
 }
 ```
+
+#line(length: 100%, stroke: (paint: blue, thickness: 1pt, dash: "dashed"))
 
 == Durchschnitt
 ```java
@@ -325,6 +341,8 @@ for (Car c : cars) {
 if (count == 0) { return 0; }
 return sum / count;
 ```
+
+#line(length: 100%, stroke: (paint: blue, thickness: 1pt, dash: "dashed"))
 
 = Lambdas und Streams
 `p -> p.age()` heisst: nimm `p`, gib `p.age()` zurück. Kurzform: `Person::age`
